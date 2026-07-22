@@ -1,3 +1,8 @@
+---
+name: strategic-planning
+description: Strategy development, communication, and execution. Use with /strategic-review and OKR alignment.
+---
+
 # Skill: Strategic Planning
 
 ## Purpose

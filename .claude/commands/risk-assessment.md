@@ -32,11 +32,11 @@ Produces a standardized risk assessment and score for any initiative, decision, 
 | 4 | Major — material financial loss, significant reputational damage, or regulatory penalty |
 | 5 | Catastrophic — existential threat, criminal liability, or company-ending consequence |
 
-### Risk Score = Likelihood × Impact
+### Risk Score = Likelihood + Impact (range 2–10)
 
 | Score | Level | Governance Action |
 |---|---|---|
-| 1–3 | LOW | BU Head manages; log in risk register |
+| 2–3 | LOW | BU Head manages; log in risk register |
 | 4–6 | MEDIUM | COO notified within 24 hours; mitigation plan required |
 | 7–8 | HIGH | CEO stop-the-line; initiative paused pending CEO decision |
 | 9–10 | CRITICAL | Board emergency session within 48 hours |
@@ -49,7 +49,7 @@ Produces a standardized risk assessment and score for any initiative, decision, 
 ENTERPRISE RISK ASSESSMENT
 ════════════════════════════════════════════════
 Initiative/Matter: [ID or description]
-Assessed by: Risk Assessment System
+Assessed by: Risk Officer
 Date: [ISO date]
 ════════════════════════════════════════════════
 
@@ -60,10 +60,10 @@ Risk 1: [Risk name]
   Description: [What could go wrong and how]
   Likelihood:  [1–5] — [Rationale]
   Impact:      [1–5] — [Rationale]
-  Score:       [1–25] → [LOW | MEDIUM | HIGH | CRITICAL]
+  Score:       [2–10] → [LOW | MEDIUM | HIGH | CRITICAL]
   Mitigations: [Specific mitigation actions]
   Owner:       [Role responsible]
-  Residual score after mitigation: [1–25]
+  Residual score after mitigation: [2–10]
 
 [Repeat for each identified risk]
 

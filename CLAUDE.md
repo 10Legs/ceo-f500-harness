@@ -39,10 +39,12 @@ All financial, legal, operational, and strategic decisions route through this ma
 
 | Risk Level | Score | Response |
 |---|---|---|
-| LOW | 1–3 | BU Head proceeds, log in risk register |
+| LOW | 2–3 | BU Head proceeds, log in risk register |
 | MEDIUM | 4–6 | COO notified within 24 hours |
 | HIGH | 7–8 | CEO stop-the-line; initiative paused |
 | CRITICAL | 9–10 | Board emergency session within 48 hours |
+
+_Risk Score = Likelihood (1–5) + Impact (1–5); range 2–10. Scored by the Risk Officer via `/risk-assessment`; logged in `registers/risk-register.md`._
 
 ### Automatic Legal Review Triggers (Always route to GC — no exceptions)
 
@@ -128,6 +130,12 @@ Each agent must signal a specific exit state before the next stage begins:
 | CISO | "CISO review complete. [CLEARED | CONDITIONAL | HOLD — SECURITY RISK]. Regulatory flags: [NONE | GC NOTIFICATION REQUIRED]." |
 | Corp Comms | "Corp Comms review complete. [CLEARED FOR RELEASE | CONDITIONAL | HOLD — DO NOT RELEASE]. Legal clearance: [CONFIRMED | REQUIRED]." |
 | IR | "IR review complete. [CLEARED FOR DISCLOSURE | CONDITIONAL | HOLD — MNPI RISK]. Reg FD status: [COMPLIANT | FLAG FOR GC]." |
+| Risk Officer | "Risk assessment complete. Highest score: [n] — [level]. [PROCEED | PROCEED WITH MITIGATION | STOP-THE-LINE]. Risk register updated." |
+| CMO | "CMO review complete. [APPROVED FOR RELEASE | CONDITIONAL — GC REVIEW REQUIRED | HOLD]. Brand alignment: [CONFIRMED | CONCERN]." |
+| CCO | "CCO creative review complete. [CONCEPTS DELIVERED | ADDITIONAL DIRECTIONS AVAILABLE | ESCALATION NEEDED]." |
+| CTO | "CTO review complete. [APPROVED | CONDITIONAL APPROVAL | REJECTED]. Technology risk: [LOW | MEDIUM | HIGH]." |
+| CHRO | "CHRO review complete. [APPROVED | CONDITIONAL — GC ROUTING REQUIRED | ESCALATED TO CEO]. Headcount impact: [n]." |
+| CRO | "CRO review complete. [APPROVED | CONDITIONAL — ROUTE TO GC/CFO | REJECTED]. Revenue impact: $[amount]." |
 | BU Heads | "Deliverable complete. Ready for Internal Audit." |
 | Internal Audit | "IA validation complete. Approved for Board/CEO review." |
 | CEO | "Approved for execution." or "Returned for revision." |
@@ -239,7 +247,11 @@ AUDITOR=[BIG4_FIRM]
 
 ### Corporate Records Retention
 
-All initiative documents are permanent corporate records. Never delete. Archive to corporate records system on initiative close.
+All initiative documents are permanent corporate records. Never delete.
+
+- Per-initiative documents live in `initiatives/INI-YYYY-###/` (created by `/start-initiative`; see `initiatives/README.md`)
+- Enterprise registers live in `registers/` — initiative, risk, budget-authorization, research, decision-log
+- On initiative close (`/end-initiative`), mark the register row CLOSED; documents remain in place as the permanent archive
 
 ---
 

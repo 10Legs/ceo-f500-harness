@@ -1,3 +1,8 @@
+---
+name: audit-evidence
+description: Collecting, organizing, and validating audit evidence packages. Use when preparing Stage 4 IA validation, SOX testing evidence, or initiative close-out documentation.
+---
+
 # Skill: Audit Evidence
 
 ## Purpose

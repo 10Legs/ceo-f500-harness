@@ -1,3 +1,8 @@
+---
+name: m-and-a
+description: Deal evaluation, due diligence, valuation, and integration. Use with /m-and-a-diligence.
+---
+
 # Skill: M&A
 
 ## Purpose

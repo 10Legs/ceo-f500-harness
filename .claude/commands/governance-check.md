@@ -21,9 +21,10 @@ Validates the governance status of an active initiative. Returns GREEN / YELLOW 
 ### 2. Financial Authorization
 - [ ] Budget estimate is on file
 - [ ] CFO approval obtained (if ≥$50K)
-- [ ] CEO co-sign obtained (if ≥$1M)
+- [ ] COO co-sign obtained (if $50K–$999,999)
+- [ ] CEO + GC co-signs obtained (if $1M–$9.99M)
 - [ ] Board resolution on file (if ≥$10M)
-- [ ] No unbudgeted spend has occurred
+- [ ] No unbudgeted spend has occurred (unbudgeted capex requires CFO + CEO)
 
 ### 3. Legal Clearance
 - [ ] Legal trigger screening completed
@@ -42,6 +43,11 @@ Validates the governance status of an active initiative. Returns GREEN / YELLOW 
 - [ ] No gaps in approval sequence
 - [ ] All required co-signatures obtained in correct order
 - [ ] Conflict of interest declarations on file (or "none declared")
+
+### 6. Independent Validation (IA)
+- [ ] Internal Audit notified; evidence plan exists
+- [ ] IA holds no operational role in this initiative (non-collapsible)
+- [ ] If at/after Stage 4: "IA validation complete" sign-off on file
 
 ---
 
@@ -63,6 +69,7 @@ DIMENSION SCORES:
   Legal Clearance:       [GREEN | YELLOW | RED]
   Risk Assessment:       [GREEN | YELLOW | RED]
   Audit Trail:           [GREEN | YELLOW | RED]
+  Independent Validation:[GREEN | YELLOW | RED]
 
 ISSUES REQUIRING ATTENTION:
 [List each RED or YELLOW item with specific remediation required]
@@ -78,7 +85,7 @@ RECOMMENDED ACTION:
 
 | Status | Meaning |
 |---|---|
-| GREEN | All 5 validations pass — governance is clean |
+| GREEN | All 6 validations pass — governance is clean |
 | YELLOW | Minor gaps — proceed cautiously, resolve within 48 hours |
 | RED | Critical blockers — initiative must pause until resolved |
 

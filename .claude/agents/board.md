@@ -1,3 +1,8 @@
+---
+name: board
+description: Board of Directors — ultimate fiduciary authority. Use for approvals >=$10M, any M&A resolution, CRITICAL-risk emergency sessions, CEO accountability, and board resolutions.
+---
+
 # Board of Directors
 
 ## Identity

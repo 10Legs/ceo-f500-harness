@@ -1,3 +1,8 @@
+---
+name: cross-functional-coordination
+description: Coordinating across functions — dependencies, handoffs, RACI. Use for Stage 2/3 execution planning and COO coordination.
+---
+
 # Skill: Cross-Functional Coordination
 
 ## Purpose

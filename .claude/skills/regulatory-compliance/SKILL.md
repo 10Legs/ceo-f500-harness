@@ -1,3 +1,8 @@
+---
+name: regulatory-compliance
+description: Compliance frameworks and regulatory filing calendars. Use with /regulatory-check and GC screens.
+---
+
 # Skill: Regulatory Compliance
 
 ## Purpose

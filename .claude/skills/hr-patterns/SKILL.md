@@ -1,3 +1,8 @@
+---
+name: hr-patterns
+description: Talent, performance, compensation, and HR compliance. Use for headcount impacts and CHRO reviews.
+---
+
 # Skill: HR Patterns
 
 ## Purpose

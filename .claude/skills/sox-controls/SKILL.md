@@ -1,3 +1,8 @@
+---
+name: sox-controls
+description: SOX control design, testing, and reporting. Use for SOX 302/404 work and IA validation.
+---
+
 # Skill: SOX Controls
 
 ## Purpose

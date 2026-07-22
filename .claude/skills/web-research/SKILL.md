@@ -1,3 +1,8 @@
+---
+name: web-research
+description: Governed web research via Apify MCP — actor catalog, cost controls, legal boundaries. Use with /research.
+---
+
 # Skill: Web Research (Apify)
 
 ## Purpose

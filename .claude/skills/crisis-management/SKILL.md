@@ -1,3 +1,8 @@
+---
+name: crisis-management
+description: Enterprise crisis handling from classification through resolution. Use with /crisis-response for L1-L4 incidents.
+---
+
 # Skill: Crisis Management
 
 ## Purpose

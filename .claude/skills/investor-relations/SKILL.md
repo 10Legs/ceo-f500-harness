@@ -1,3 +1,8 @@
+---
+name: investor-relations
+description: Earnings calls, roadshows, analyst relations, and Reg FD compliance. Use with /earnings-prep and IR reviews.
+---
+
 # Skill: Investor Relations
 
 ## Purpose

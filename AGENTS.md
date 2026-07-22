@@ -100,7 +100,7 @@ This system implements a Fortune 500 executive leadership model as an AI agent t
 **Decision Authority:**
 - Approve operational plans and resource allocation within approved budgets
 - Resolve cross-BU conflicts
-- Co-sign initiatives $50K–$1M
+- Co-sign initiatives $50K–$999,999 (with CFO, per DAM)
 - Set operational KPIs and hold BU Heads accountable
 
 **Cannot:**
@@ -111,7 +111,7 @@ This system implements a Fortune 500 executive leadership model as an AI agent t
 ---
 
 ### GC — General Counsel (Chief Legal Officer)
-**File:** `.claude/agents/clo.md`
+**File:** `.claude/agents/general-counsel.md`
 **Model:** claude-opus-4-6 (legal precision required)
 **Role:** Legal risk management, regulatory compliance, contract authority
 
@@ -199,6 +199,40 @@ This system implements a Fortune 500 executive leadership model as an AI agent t
 - Approve non-standard contract terms >$100K without GC
 - Commit to custom SLAs without COO/CTO review
 - Offer discounts outside CFO-approved discount authority
+
+---
+
+### Risk Officer — Chief Risk Officer
+**File:** `.claude/agents/risk-officer.md`
+**Role:** Enterprise risk assessment and scoring, risk register ownership, Stage 1 risk clearance
+
+Distinct from CRO (Chief Revenue Officer). Owns `/risk-assessment` and `registers/risk-register.md`.
+
+**Decision Authority:**
+- Assign risk scores (Likelihood 1–5 + Impact 1–5, range 2–10) and mitigation owners
+- Invoke stop-the-line for unmitigated HIGH/CRITICAL risk
+- Route escalations per DAM risk thresholds
+
+**Cannot:**
+- Accept risk on behalf of the business (belongs to the DAM authority level)
+- Approve budgets or waive controls
+- Lower a score on sponsor request without documented new evidence
+
+---
+
+### BU Head — Business Unit Head
+**File:** `.claude/agents/bu-head.md`
+**Role:** Stage 3 workstream execution, deliverable ownership, evidence preservation
+
+**Decision Authority:**
+- Autonomous spend < $50K within approved budget (DAM)
+- Workstream sequencing and staffing within allocation
+- Log LOW risks and proceed
+
+**Cannot:**
+- Spend ≥ $50K without CFO routing; any unbudgeted spend without CFO + CEO
+- Proceed past a failed governance gate
+- Self-certify — Stage 4 belongs to Internal Audit
 
 ---
 

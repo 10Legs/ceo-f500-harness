@@ -1,3 +1,8 @@
+---
+name: procurement
+description: Vendor selection, negotiation, and vendor management. Use for vendor contracts and spend requests.
+---
+
 # Skill: Procurement
 
 ## Purpose

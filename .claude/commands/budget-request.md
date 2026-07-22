@@ -59,11 +59,13 @@ VENDOR / CONTRACT:
   GC review required:    [Yes if >$250K]
 
 APPROVAL CHAIN (auto-populated per DAM):
-  [ ] BU Head (< $50K)
-  [ ] CFO (≥ $50K)
-  [ ] COO co-sign ($50K–$1M)
-  [ ] CEO co-sign (≥ $1M)
+  [ ] BU Head (< $50K — autonomous)
+  [ ] CFO co-sign (≥ $50K)
+  [ ] COO co-sign ($50K–$999,999)
+  [ ] CEO co-sign ($1M–$9.99M)
+  [ ] GC co-sign ($1M–$9.99M; also any contract > $250K)
   [ ] Board resolution (≥ $10M)
+  [ ] CFO + CEO (any unbudgeted capex, regardless of amount)
 ════════════════════════════════════════════════
 ```
 
@@ -92,7 +94,7 @@ When CFO reviews this request:
 
 ## Tracking
 
-All budget requests logged in Budget Authorization Register with:
+All budget requests logged in `registers/budget-authorization-register.md` with:
 - BRQ-ID, amount, type, initiative, requestor
 - Approval chain status
 - Outcome, approver, date

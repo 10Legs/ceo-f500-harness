@@ -1,3 +1,8 @@
+---
+name: competitive-intelligence
+description: Ethical competitive intelligence gathering and analysis. Use for market and competitor research and /research competitive briefs.
+---
+
 # Skill: Competitive Intelligence
 
 ## Purpose

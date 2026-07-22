@@ -162,20 +162,20 @@ Dynamic actor discovery from Apify's full 23,000+ actor marketplace is intention
 3. The `.mcp.json` configuration is already included — Claude Code picks it up automatically
 4. Run `/mcp` to verify the server is connected
 
-See `.claude/SETUP.md` Step 5 for the full setup walkthrough and `.claude/skills/web-research/README.md` for the complete actor catalog, cost table, agent access controls, and legal boundaries.
+See `.claude/SETUP.md` Step 5 for the full setup walkthrough and `.claude/skills/web-research/SKILL.md` for the complete actor catalog, cost table, agent access controls, and legal boundaries.
 
 ---
 
 ## Skill Library
 
-17 underlying skills that agents draw on across workflows:
+18 underlying skills that agents draw on across workflows:
 
 - Financial Reporting
 - SOX Controls
 - Strategic Planning
 - Enterprise Risk & Audit
 - Corporate Communications
-- Legal Review
+- Legal Patterns (contracts, legal risk, opinions)
 - M&A
 - Investor Relations
 - Cross-Functional Coordination
@@ -229,31 +229,41 @@ Financial figures always include exact amounts, currency, time period, and sourc
 ├── CLAUDE.md                        # Core governance rules, DAM, legal triggers
 ├── AGENTS.md                        # Agent roster, org chart, interaction model
 ├── README.md                        # This file
+├── initiatives/                     # Per-initiative corporate records (INI-YYYY-###/)
+├── registers/                       # Initiative, risk, budget, research, decision registers
 ├── templates/
 │   ├── initiative-brief-template.md
 │   ├── risk-assessment-template.md
+│   ├── budget-authorization-template.md
+│   ├── legal-clearance-template.md
+│   ├── execution-plan-template.md
+│   ├── audit-evidence-package-template.md
 │   └── board-deck-template.md
 └── .claude/
     ├── SETUP.md                     # Configuration guide
     ├── AGENT_OUTPUT_GUIDE.md        # Output format standards
-    ├── agents/                      # 15 agent persona files
+    ├── settings.json                # Governance hooks wiring
+    ├── hooks/                       # SessionStart banner + governance reminder scripts
+    ├── agents/                      # 17 agent persona files (with subagent frontmatter)
     │   ├── ceo.md
     │   ├── cfo.md
     │   ├── coo.md
-    │   ├── clo.md                   # GC / General Counsel
+    │   ├── general-counsel.md       # GC / Chief Legal Officer
     │   ├── cto.md
     │   ├── ciso.md
     │   ├── cmo.md
     │   ├── cco.md                   # Chief Creative Officer
     │   ├── corp-comms.md
-    │   ├── cro.md
+    │   ├── cro.md                   # Chief Revenue Officer
+    │   ├── risk-officer.md          # Chief Risk Officer
     │   ├── chro.md
     │   ├── ir.md
+    │   ├── bu-head.md               # Business Unit Head
     │   ├── chief-of-staff.md
     │   ├── internal-audit.md
     │   └── board.md
-    ├── commands/                    # 16 slash commands
-    └── skills/                     # 18 domain skill libraries
+    ├── commands/                    # 17 slash commands
+    └── skills/                      # 18 domain skills (SKILL.md each)
 ```
 
 ---
@@ -272,7 +282,7 @@ This is configured in `CLAUDE.md` under `## User Role` and can be changed there 
 
 **2. Calibrate the DAM** — Adjust the financial thresholds in `CLAUDE.md` to match your organization's actual approval levels.
 
-**3. Add industry regulations** — Open `.claude/skills/regulatory-compliance/README.md` and add your applicable frameworks (FINRA, HIPAA, FERC, ITAR, etc.).
+**3. Add industry regulations** — Open `.claude/skills/regulatory-compliance/SKILL.md` and add your applicable frameworks (FINRA, HIPAA, FERC, ITAR, etc.).
 
 **4. Populate agent context** — For each agent in `.claude/agents/`, add a Company Context section with current OKRs, active initiatives, known risks, and key stakeholder names.
 

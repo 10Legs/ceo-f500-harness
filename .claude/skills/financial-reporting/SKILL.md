@@ -1,3 +1,8 @@
+---
+name: financial-reporting
+description: P&L, balance sheet, cash flow, and board financial packages. Use for monthly close, QBR financials, and /board-report.
+---
+
 # Skill: Financial Reporting
 
 ## Purpose

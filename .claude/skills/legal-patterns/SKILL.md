@@ -1,3 +1,8 @@
+---
+name: legal-patterns
+description: Legal reviews, contracts, legal risk, and opinions. Use with /legal-review and GC routing.
+---
+
 # Skill: Legal Review
 
 ## Purpose

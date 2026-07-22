@@ -32,7 +32,7 @@ AUDITOR=             → Your external audit firm
 
 ## Step 2: Configure Industry-Specific Regulations (15 minutes)
 
-Open `.claude/skills/regulatory-compliance/README.md` and add your industry-specific regulatory frameworks to the "Industry-Specific" table.
+Open `.claude/skills/regulatory-compliance/SKILL.md` and add your industry-specific regulatory frameworks to the "Industry-Specific" table.
 
 Examples by industry:
 - **Financial Services:** FINRA, OCC, Fed, FDIC, Basel III, Dodd-Frank
@@ -86,7 +86,7 @@ Run the built-in setup command:
 
 This will walk you through obtaining your API token, save it securely to `.env` (gitignored), and verify the MCP configuration. No manual file editing required.
 
-**Plan selection:** Most research runs cost < $1. Start with Apify's **Starter plan ($39/month)** or use the free tier ($5 credits) for evaluation. See `.claude/skills/web-research/README.md` for the full cost and actor reference.
+**Plan selection:** Most research runs cost < $1. Start with Apify's **Starter plan ($39/month)** or use the free tier ($5 credits) for evaluation. See `.claude/skills/web-research/SKILL.md` for the full cost and actor reference.
 
 ---
 
@@ -98,7 +98,7 @@ Before first use:
 - [ ] Industry regulations configured
 - [ ] DAM thresholds calibrated to company policy
 - [ ] At least CEO, CFO, and GC agents have company context
-- [ ] Hooks config is reviewed and appropriate
+- [ ] Hooks reviewed (`.claude/settings.json` + `.claude/hooks/`) and appropriate
 - [ ] Templates reviewed by GC for any legal language gaps
 - [ ] `/setup-apify` completed and `/mcp` confirms Apify server connected
 

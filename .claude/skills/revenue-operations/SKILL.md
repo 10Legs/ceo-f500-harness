@@ -1,3 +1,8 @@
+---
+name: revenue-operations
+description: Pipeline, forecasting, deal structure, and CRM hygiene. Use for CRO reviews and revenue analysis.
+---
+
 # Skill: Revenue Operations
 
 ## Purpose

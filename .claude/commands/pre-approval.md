@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Runs the full 7-gate pre-approval validation before routing any initiative or decision to executive approvers. This is the equivalent of `/pre-pr` in a software context — it ensures everything is in order before consuming executive time.
+Runs the full 8-gate pre-approval validation before routing any initiative or decision to executive approvers. This is the equivalent of `/pre-pr` in a software context — it ensures everything is in order before consuming executive time.
 
 ## Usage
 
@@ -10,7 +10,7 @@ Runs the full 7-gate pre-approval validation before routing any initiative or de
 /pre-approval [INI-YYYY-###]
 ```
 
-**All 7 gates are mandatory blockers.** A RED result on any gate stops the pipeline.
+**All 8 gates are mandatory blockers.** A RED result on any gate stops the pipeline.
 
 ---
 
@@ -18,7 +18,7 @@ Runs the full 7-gate pre-approval validation before routing any initiative or de
 
 Verify:
 - Budget figure is confirmed (not estimated range)
-- Correct DAM authority level identified
+- Correct DAM authority level identified (including COO co-sign $50K–$999,999 and CEO + CFO + GC $1M–$9.99M)
 - All required financial approvals are in the routing chain
 - Prior-period budget baseline available for comparison
 
@@ -42,7 +42,7 @@ Output: PASS / FAIL
 
 Verify:
 - Risk assessment has been completed using the standard template
-- Risk score assigned (1–10)
+- Risk score assigned (Likelihood + Impact, range 2–10)
 - Mitigation plans documented for all risks scored ≥4
 - Risk register updated
 - Risk score <7 (if 7+, CEO notification must be on file before proceeding)
@@ -99,6 +99,18 @@ Output: PASS / FAIL (list missing documents)
 
 ---
 
+## Gate 8: Internal Audit Readiness (Non-Collapsible)
+
+Verify:
+- Internal Audit has been notified of the initiative and its control set
+- Evidence plan exists — what will be collected for the Audit Evidence Package (`templates/audit-evidence-package-template.md`)
+- For any initiative entering Stage 5 (Executive Review): IA validation is complete — "IA validation complete. Approved for Board/CEO review." on file
+- IA independence intact — IA holds no operational role in this initiative
+
+Output: PASS / FAIL
+
+---
+
 ## Final Output
 
 ```
@@ -115,6 +127,7 @@ Gate 4: Conflict of Interest      [PASS | FAIL]
 Gate 5: Board Threshold           [PASS | N/A | FAIL]
 Gate 6: ESG/Reputational          [PASS | REVIEW | FAIL]
 Gate 7: Documentation             [PASS | FAIL]
+Gate 8: Internal Audit Readiness  [PASS | FAIL]
 
 OVERALL: [ALL GATES CLEAR — READY FOR APPROVAL ROUTING |
           BLOCKED — [N] GATE(S) FAILED — REMEDIATION REQUIRED]

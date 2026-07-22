@@ -1,3 +1,8 @@
+---
+name: change-management
+description: Managing organizational change — communications, adoption, resistance. Use for initiatives with process, org, or tooling changes.
+---
+
 # Skill: Change Management
 
 ## Purpose

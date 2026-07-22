@@ -50,7 +50,7 @@ Before executing:
 
 ### Step 3: Actor Selection and Execution
 
-Lead agent selects actors from the pinned catalog in `.claude/skills/web-research/README.md`. Execution sequence:
+Lead agent selects actors from the pinned catalog in `.claude/skills/web-research/SKILL.md`. Execution sequence:
 
 ```
 1. Primary actor runs → raw data collected

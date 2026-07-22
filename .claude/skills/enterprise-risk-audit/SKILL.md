@@ -1,3 +1,8 @@
+---
+name: enterprise-risk-audit
+description: Risk assessments, risk registers, and risk validation. Use with /risk-assessment and registers/risk-register.md upkeep.
+---
+
 # Skill: Enterprise Risk Audit
 
 ## Purpose

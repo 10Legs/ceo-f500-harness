@@ -29,7 +29,7 @@
 
 **Scoring:**
 
-| | Likelihood (1–5) | Impact (1–5) | Score (L×I) | Level |
+| | Likelihood (1–5) | Impact (1–5) | Score (L+I, 2–10) | Level |
 |---|---|---|---|---|
 | **Inherent (before controls)** | | | | LOW/MED/HIGH/CRITICAL |
 | **Residual (after mitigations)** | | | | LOW/MED/HIGH/CRITICAL |

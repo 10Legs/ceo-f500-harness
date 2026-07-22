@@ -22,7 +22,7 @@ Kicks off the full enterprise initiative lifecycle. Validates strategic alignmen
 - If OKR match confirmed: continue
 
 ### Step 3: Initiative Brief Creation
-Invoke Chief of Staff agent to draft the Initiative Brief using the standard template from `AGENTS.md`. Brief must include:
+Invoke Chief of Staff agent to draft the Initiative Brief using `templates/initiative-brief-template.md`, saved to `initiatives/INI-YYYY-###/initiative-brief.md`. Brief must include:
 - Initiative ID (auto-generate: INI-YYYY-###)
 - Strategic alignment (OKR mapping)
 - Business case
@@ -38,7 +38,7 @@ Budget estimate provided?
   If YES:
     <$50K        → BU Head approves → skip to Stage 2
     $50K-$999K   → CFO + COO route
-    $1M-$9.99M   → CFO + COO + CEO route
+    $1M-$9.99M   → CEO + CFO + GC route
     ≥$10M        → Board approval required
 
   If NO:
@@ -62,7 +62,7 @@ Output the complete approval chain required before execution:
 
 ### Step 6: Route and Confirm
 - Route Initiative Brief to first required approver
-- Record initiative in the active initiative register
+- Create `initiatives/INI-YYYY-###/` and record the initiative in `registers/initiative-register.md`
 - Confirm to user: 5-point launch confirmation
 
 ---
