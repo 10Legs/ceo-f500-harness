@@ -18,8 +18,8 @@ Configures the Apify MCP integration for this harness. Collects your Apify API t
 
 Check whether Apify is already configured:
 
-1. Run `echo $APIFY_TOKEN` — if a token is already set in the environment, report it (masked: show only last 4 characters) and ask the user if they want to update it.
-2. Check whether `.env` exists in the project root and whether it contains `APIFY_TOKEN`.
+1. Run `[ -n "$APIFY_TOKEN" ] && echo "APIFY_TOKEN is set (ends in ...${APIFY_TOKEN: -4})" || echo "APIFY_TOKEN is not set"`. It never prints the whole token. If a token is set, report it as shown and ask the user if they want to update it.
+2. Check whether `.env` exists in the project root and whether it contains `APIFY_TOKEN`, without printing the file: run `test -f .env && echo ".env exists" || echo ".env not found"`, then `grep -q '^APIFY_TOKEN=.' .env 2>/dev/null && echo "APIFY_TOKEN present" || echo "APIFY_TOKEN missing"`. Never read or print `.env`: it holds the token.
 3. Confirm `.mcp.json` exists at the project root.
 
 Report findings before proceeding:
@@ -56,7 +56,7 @@ Write `APIFY_TOKEN=<token>` to the `.env` file in the project root.
 
 Never overwrite other entries in `.env`.
 
-After writing, confirm the file was updated by reading it back and verifying the token is present (display masked: `APIFY_TOKEN=apify_api_...XXXX`).
+After writing, confirm the token is present without printing it: run `grep -q '^APIFY_TOKEN=apify_api_' .env && echo "APIFY_TOKEN saved" || echo "APIFY_TOKEN not saved"`. Do not read the file back: that would print the whole token. Display it masked: `APIFY_TOKEN=apify_api_...XXXX`.
 
 ### Step 4: Verify .mcp.json
 
